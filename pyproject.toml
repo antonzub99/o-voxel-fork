@@ -30,7 +30,7 @@ dependencies = [
     "zstandard",
     "easydict",
     "cumesh @ git+https://github.com/JeffreyXiang/CuMesh.git",
-    "flex_gemm @ git+https://github.com/JeffreyXiang/FlexGEMM.git",
+    "flex_gemm @ git+https://github.com/antonzub99/FlexGEMM.git",
 ]
 
 [tool.ruff]
